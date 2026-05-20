@@ -1,0 +1,116 @@
+.abm-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(26, 35, 126, 0.35);
+    z-index: 1200;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+}
+
+.abm-modal {
+    width: min(520px, 100%);
+    max-height: calc(100vh - 48px);
+    overflow: auto;
+    padding: 20px 24px 22px;
+    border-radius: 12px;
+}
+
+.abm-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 8px;
+}
+
+.abm-header h2 {
+    margin: 0;
+    font-size: 1.2rem;
+    color: var(--color-primary, #1a237e);
+}
+
+.abm-close {
+    border: none;
+    background: transparent;
+    font-size: 1.75rem;
+    line-height: 1;
+    cursor: pointer;
+    color: #616161;
+}
+
+.abm-lead {
+    margin: 0 0 8px;
+    font-size: 14px;
+    color: #37474f;
+}
+
+.abm-note {
+    margin: 0 0 18px;
+    font-size: 13px;
+    color: #616161;
+    line-height: 1.45;
+}
+
+.abm-label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #546e7a;
+    margin-bottom: 8px;
+}
+
+.abm-textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px 14px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 14px;
+    resize: vertical;
+    min-height: 100px;
+    margin-bottom: 18px;
+}
+
+.abm-textarea:focus {
+    outline: none;
+    border-color: var(--color-primary, #1a237e);
+}
+
+.abm-actions {
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+}
+
+.abm-cancel,
+.abm-submit {
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    border: none;
+    font-family: inherit;
+}
+
+.abm-cancel {
+    background: #eceff1;
+    color: #37474f;
+}
+
+.abm-submit {
+    background: #b71c1c;
+    color: #fff;
+}
+
+.abm-submit:disabled,
+.abm-cancel:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}

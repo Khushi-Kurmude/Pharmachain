@@ -1,0 +1,37 @@
+
+> medicine-supply-chain-api@1.0.0 start
+> node src/server.js
+
+Medicine Supply Chain API server running on http://0.0.0.0:3001
+Health check available at http://0.0.0.0:3001/health
+Connecting to Fabric network as admin...
+Successfully connected to Fabric network
+Evaluating transaction: GetAllBatches
+Evaluating transaction: GetAllBatches
+Evaluating transaction: GetAllBatches
+Evaluating transaction: GetAllBatches
+Evaluating transaction: GetAllBatches
+Evaluating transaction: GetAllBatches
+Evaluating transaction: GetAllBatches
+Evaluating transaction: GetAllBatches
+Submitting transaction: CreateBatch
+Evaluating transaction: GetAllBatches
+Evaluating transaction: GetAllBatches
+Evaluating transaction: GetHistory
+Raw chaincode result: [{"txId":"91a2e6512ae525d638dcf330be43f8b69e5e0e5e84d7e3c95acbbb99c79e0f33","timestamp":"2026-05-20T02:23:33.708Z","isDelete":false,"value":{"batchId":"Pharma_P1005","name":"EX_1","manufacturer":"Test Pharma","mfgDate":"2026-03-19","expDate":"2028-05-20","owner":"TestOwner","lifecycleStatus":"active","composition":"xyz","totalStock":20000,"remainingStock":10000,"createdAt":"2026-05-20T02:23:33.708Z","updatedAt":"2026-05-20T02:23:33.708Z"}}]
+Evaluating transaction: GetHistory
+Raw chaincode result: [{"txId":"91a2e6512ae525d638dcf330be43f8b69e5e0e5e84d7e3c95acbbb99c79e0f33","timestamp":"2026-05-20T02:23:33.708Z","isDelete":false,"value":{"batchId":"Pharma_P1005","name":"EX_1","manufacturer":"Test Pharma","mfgDate":"2026-03-19","expDate":"2028-05-20","owner":"TestOwner","lifecycleStatus":"active","composition":"xyz","totalStock":20000,"remainingStock":10000,"createdAt":"2026-05-20T02:23:33.708Z","updatedAt":"2026-05-20T02:23:33.708Z"}}]
+Evaluating transaction: GetAllBatches
+Evaluating transaction: GetAllBatches
+Evaluating transaction: GetArchivedBatches
+Evaluating transaction: GetArchivedBatches
+Evaluating transaction: GetAllBatches
+Evaluating transaction: GetAllBatches
+Evaluating transaction: GetHistory
+Raw chaincode result: [{"txId":"2b157f9e57bc5e6d402b189b03aeff73515bd67d70a5568350dac800d376b997","timestamp":"2026-05-04T10:21:09.208Z","isDelete":false,"value":{"batchId":"Pharma_P1002","name":"Crocis 650","manufacturer":"Test Pharma","mfgDate":"2026-01-01","expDate":"2026-12-31","owner":"Manufacturer_Pfizer","createdAt":"2026-05-04T10:21:09.208Z","updatedAt":"2026-05-04T10:21:09.208Z"}}]
+Evaluating transaction: GetAllBatches
+Evaluating transaction: GetAllBatches
+Evaluating transaction: GetHistory
+Raw chaincode result: [{"txId":"0a615ad260d913f0d3da0170a13b011bd7e317521e08c8db041a278d00329c62","timestamp":"2026-05-02T19:58:53.525Z","isDelete":false,"value":{"batchId":"BATCH104","name":"fg","manufacturer":"sdfgh","mfgDate":"2026-02-12","expDate":"2026-11-11","owner":"zxcvb","createdAt":"2026-05-02T19:58:53.525Z","updatedAt":"2026-05-02T19:58:53.525Z"}}]
+Evaluating transaction: GetHistory
+Raw chaincode result: [{"txId":"0a615ad260d913f0d3da0170a13b011bd7e317521e08c8db041a278d00329c62","timestamp":"2026-05-02T19:58:53.525Z","isDelete":false,"value":{"batchId":"BATCH104","name":"fg","manufacturer":"sdfgh","mfgDate":"2026-02-12","expDate":"2026-11-11","owner":"zxcvb","createdAt":"2026-05-02T19:58:53.525Z","updatedAt":"2026-05-02T19:58:53.525Z"}}]

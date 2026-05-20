@@ -1,0 +1,10 @@
+{
+  "name": "pharmachain-project",
+  "version": "1.0.0",
+  "description": "Medicine Supply Chain Project",
+  "scripts": {
+    "start": "./scripts/start-all.sh",
+    "stop": "./scripts/stop-all.sh",
+    "install-deps": "./scripts/install-dependencies.sh"
+  }
+}

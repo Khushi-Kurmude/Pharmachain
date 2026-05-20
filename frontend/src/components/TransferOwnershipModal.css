@@ -1,0 +1,148 @@
+.tom-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(26, 35, 126, 0.35);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2000;
+    padding: 20px;
+}
+
+.dashboard-card-shadow {
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+}
+
+.tom-modal {
+    background: #fff;
+    border-radius: 8px;
+    max-width: 480px;
+    width: 100%;
+    padding: 24px;
+    font-family: 'Inter', sans-serif;
+}
+
+.tom-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.tom-header h2 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #1a237e;
+}
+
+.tom-close {
+    border: none;
+    background: #f5f5f5;
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    font-size: 1.5rem;
+    line-height: 1;
+    cursor: pointer;
+    color: #424242;
+}
+
+.tom-close:hover {
+    background: #eee;
+}
+
+.tom-batch {
+    font-size: 0.875rem;
+    color: #616161;
+    margin-bottom: 8px;
+}
+
+.tom-current {
+    font-size: 0.9rem;
+    margin-bottom: 16px;
+    color: #333;
+}
+
+.tom-current strong {
+    color: #1a237e;
+}
+
+.tom-hint {
+    font-size: 0.8125rem;
+    color: #616161;
+    line-height: 1.45;
+    margin-bottom: 12px;
+}
+
+.tom-hint--warn {
+    color: #c62828;
+    font-weight: 500;
+}
+
+.tom-label {
+    display: block;
+    font-size: 0.8125rem;
+    font-weight: 600;
+    color: #424242;
+    margin-bottom: 6px;
+}
+
+.tom-input {
+    width: 100%;
+    padding: 12px 14px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 14px;
+    font-family: 'Inter', sans-serif;
+}
+
+.tom-input:focus {
+    outline: none;
+    border-color: #1a237e;
+}
+
+.tom-preview {
+    font-size: 0.8125rem;
+    margin-top: 10px;
+    color: #424242;
+}
+
+.tom-preview strong {
+    color: #2e7d32;
+}
+
+.tom-actions {
+    display: flex;
+    gap: 12px;
+    justify-content: flex-end;
+    margin-top: 20px;
+}
+
+.tom-btn {
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    border: none;
+    font-family: 'Inter', sans-serif;
+}
+
+.tom-btn:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+.tom-btn--ghost {
+    background: #f5f5f5;
+    color: #424242;
+}
+
+.tom-btn--primary {
+    background: #2e7d32;
+    color: #fff;
+}
+
+.tom-btn--primary:hover:not(:disabled) {
+    filter: brightness(1.06);
+}

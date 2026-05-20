@@ -1,0 +1,469 @@
+.all-batches-container {
+    margin-bottom: 0;
+}
+
+.inventory-hint {
+    font-size: 13px;
+    color: #616161;
+    margin-bottom: 16px;
+    line-height: 1.4;
+}
+
+.inventory-hint strong {
+    color: #1a237e;
+}
+
+.logistics-hint {
+    margin-top: -8px;
+}
+
+.batch-badges-row {
+    margin-bottom: 8px;
+}
+
+.op-badge {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.op-badge--transit {
+    background: rgba(251, 192, 45, 0.2);
+    color: #f57f17;
+    border: 1px solid rgba(251, 192, 45, 0.6);
+}
+
+.op-badge--held {
+    background: #e8eaf6;
+    color: #3949ab;
+    border: 1px solid #c5cae9;
+}
+
+.op-badge--danger {
+    background: rgba(211, 47, 47, 0.1);
+    color: #d32f2f;
+    border: 1px solid rgba(211, 47, 47, 0.35);
+}
+
+.batch-stock-strip {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding: 10px 12px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    background: linear-gradient(90deg, #e8eaf6 0%, #f3e5f5 100%);
+    border: 1px solid rgba(26, 35, 126, 0.12);
+}
+
+.batch-stock-strip__main {
+    font-size: 15px;
+    font-weight: 700;
+    color: #3949ab;
+    letter-spacing: -0.01em;
+}
+
+.batch-stock-strip__sub {
+    font-size: 12px;
+    color: #5c6bc0;
+    font-weight: 500;
+}
+
+.logistics-chip {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    color: #546e7a;
+    padding: 8px 10px;
+    background: var(--color-primary-light, #e8eaf6);
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.logistics-btn {
+    background: #fff3e0;
+    color: #e65100;
+    border: 1px solid #ffe0b2;
+}
+
+.logistics-btn:hover {
+    filter: brightness(1.03);
+}
+
+.batch-stepper-wrap {
+    margin-bottom: 12px;
+}
+
+.stepper-caption {
+    display: block;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #78909c;
+    margin-bottom: 4px;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.section-header h2 {
+    font-size: 24px;
+    font-weight: 600;
+    color: #1a237e;
+}
+
+.refresh-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 10px 20px;
+    background: #1a237e;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    font-family: 'Inter', sans-serif;
+    transition: all 0.2s;
+}
+
+.refresh-btn__icon {
+    flex-shrink: 0;
+}
+
+.refresh-btn__icon--spin {
+    animation: spin 0.85s linear infinite;
+}
+
+.refresh-btn:hover:not(:disabled) {
+    background: #283593;
+    transform: translateY(-2px);
+}
+
+.refresh-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Filters */
+.filters-card {
+    background: white;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 4px 20px rgba(26, 35, 126, 0.08);
+    border: 1px solid #eceff1;
+    margin-bottom: 24px;
+}
+
+.filter-row {
+    margin-bottom: 16px;
+}
+
+.filter-row:last-child {
+    margin-bottom: 0;
+}
+
+.filter-input {
+    width: 100%;
+    padding: 12px 16px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 14px;
+    font-family: 'Inter', sans-serif;
+    transition: border-color 0.2s;
+}
+
+.filter-input:focus {
+    outline: none;
+    border-color: #1a237e;
+}
+
+.date-filter-group {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.date-filter-group label {
+    font-weight: 500;
+    color: #666;
+    font-size: 14px;
+}
+
+.date-input {
+    padding: 8px 12px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 14px;
+    font-family: 'Inter', sans-serif;
+    transition: border-color 0.2s;
+}
+
+.date-input:focus {
+    outline: none;
+    border-color: #1a237e;
+}
+
+.clear-btn {
+    padding: 8px 16px;
+    background: #f5f5f5;
+    color: #666;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.2s;
+}
+
+.clear-btn:hover {
+    background: #e0e0e0;
+}
+
+/* Batches Grid */
+.batches-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 24px;
+    margin-bottom: 24px;
+}
+
+.batch-card {
+    background: white;
+    border-radius: 8px;
+    padding: 24px;
+    box-shadow: 0 4px 20px rgba(26, 35, 126, 0.08);
+    border: 1px solid #eceff1;
+    transition: transform 0.25s, box-shadow 0.25s;
+    position: relative;
+}
+
+.batch-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 32px rgba(26, 35, 126, 0.12);
+}
+
+.batch-card.expiring-soon {
+    border-color: #d32f2f;
+    background: #fff5f5;
+}
+
+.expiry-badge {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background: #d32f2f;
+    color: white;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.batch-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.batch-id {
+    font-size: 18px;
+    font-weight: 700;
+    color: #1a237e;
+}
+
+.status-badge {
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    color: white;
+}
+
+.batch-name {
+    font-size: 16px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 4px;
+}
+
+.batch-manufacturer {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 16px;
+}
+
+.batch-details {
+    border-top: 1px solid #e0e0e0;
+    padding-top: 16px;
+    margin-bottom: 16px;
+}
+
+.detail-item {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+}
+
+.detail-label {
+    font-size: 13px;
+    color: #666;
+    font-weight: 500;
+}
+
+.detail-value {
+    font-size: 13px;
+    color: #333;
+    font-weight: 600;
+}
+
+.batch-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.action-btn {
+    flex: 1;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+    font-family: 'Inter', sans-serif;
+    transition: all 0.2s;
+}
+
+.delete-btn--icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+}
+
+.view-btn {
+    background: #e3f2fd;
+    color: #1976d2;
+}
+
+.view-btn:hover {
+    background: #bbdefb;
+}
+
+.transfer-btn {
+    background: #e8f5e9;
+    color: #2e7d32;
+}
+
+.transfer-btn:hover {
+    background: #c8e6c9;
+}
+
+.delete-btn {
+    background: #ffebee;
+    color: #d32f2f;
+}
+
+.delete-btn:hover {
+    background: #ffcdd2;
+}
+
+/* Results Summary */
+.results-summary {
+    text-align: center;
+    padding: 16px;
+    background: white;
+    border-radius: 8px;
+    color: #666;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* Empty State */
+.empty-state {
+    text-align: center;
+    padding: 60px 20px;
+    background: white;
+    border-radius: 12px;
+}
+
+.empty-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 16px;
+    color: #90a4ae;
+}
+
+.empty-state h3 {
+    font-size: 20px;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+.empty-state p {
+    font-size: 14px;
+    color: #666;
+}
+
+/* Loading Spinner */
+.loading-spinner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px;
+}
+
+.spinner {
+    border: 4px solid #f3f3f3;
+    border-top: 4px solid #1a237e;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .batches-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-header {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+    }
+
+    .refresh-btn {
+        width: 100%;
+    }
+
+    .batch-actions {
+        flex-direction: column;
+    }
+
+    .date-filter-group {
+        flex-direction: column;
+        align-items: stretch;
+    }
+}
